@@ -6,3 +6,4 @@ A few ideas of what we can discuss during our first meeting:
   * LB also has unique configuration requirements
   * The aarch64 default config is huge
 * kexec hardware state issues are terrible to debug and there doesn't appear to be documentation (PM)
+* Can devicetree a generic hardware description or is tied to a specific kernel (fork) and version? For example, can it be stored with the boot loader. (PM)
