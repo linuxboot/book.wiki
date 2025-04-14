@@ -3,10 +3,11 @@ A few ideas of what we can discuss during our first meeting:
 ## Bureaucracy
 
 * Introductions
+  * Nill Ge from ByteDance can't make it, but we'll try to schedule a more convenient time
 * Schedule future meetings given timezones
   * Schedule meetings dedicated to state of `linuxboot`, u-root, ByteDance, petitboot? (PM)
   * Add schedule to website/Slack?
-* Should we have a mailing list (push to community members vs. pull) for meeting notes? (PM)
+* Should we push meeting notes to the mailing list? (PM)
 
 ## Shorter topics
 
