@@ -1,8 +1,13 @@
 A few ideas of what we can discuss during our first meeting:
 
+* Introductions
+* Schedule future meetings given timezones
+  * Schedule meetings dedicated to state of `linuxboot`, u-root, ByteDance, petitboot? (PM)
+
 ## Shorter topics
 
-* Should LinuxBoot always refer to the idea? Then what should we do with the LF project and linuxboot build system? (PM)
+* What is the state of the LinuxFoundation relationship? (PM)
+* Should LinuxBoot always refer to the idea? (PM)
 
 ## Broader long-term topics
 
