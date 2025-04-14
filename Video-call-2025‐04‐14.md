@@ -1,13 +1,18 @@
 A few ideas of what we can discuss during our first meeting:
 
+## Bureaucracy
+
 * Introductions
 * Schedule future meetings given timezones
   * Schedule meetings dedicated to state of `linuxboot`, u-root, ByteDance, petitboot? (PM)
+  * Add schedule to website/Slack?
+* Should we have a mailing list (push to community members vs. pull) for meeting notes? (PM)
 
 ## Shorter topics
 
 * What is the state of the LinuxFoundation relationship? (PM)
 * Should LinuxBoot always refer to the idea? (PM)
+* Are we missing any other LinuxBoot implementations? (PM)
 
 ## Broader long-term topics
 
